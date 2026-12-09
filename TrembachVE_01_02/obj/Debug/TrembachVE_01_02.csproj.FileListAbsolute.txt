@@ -1,0 +1,16 @@
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\TrembachVE_01_02.csproj.AssemblyReference.cache
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\MainWindow.g.cs
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\App.g.cs
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\TrembachVE_01_02_MarkupCompile.cache
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\TrembachVE_01_02_MarkupCompile.lref
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\bin\Debug\TrembachVE_01_02.exe.config
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\bin\Debug\TrembachVE_01_02.exe
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\bin\Debug\TrembachVE_01_02.pdb
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\MainWindow.baml
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\TrembachVE_01_02.g.resources
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\TrembachVE_01_02.Properties.Resources.resources
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\TrembachVE_01_02.csproj.GenerateResource.cache
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\TrembachVE_01_02.csproj.CoreCompileInputs.cache
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\TrembachVE_01_02.exe
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\TrembachVE_01_02.pdb
+C:\Users\лера\OneDrive\Desktop\TrembachVE_01_02\TrembachVE_01_02\obj\Debug\TrembachVE_01_02.exe.config

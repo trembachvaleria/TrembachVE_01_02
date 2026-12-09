@@ -1,0 +1,33 @@
+﻿<Window x:Class="TrembachVE_01_02.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TrembachVE_01_02"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Наименование процессора: " Margin="5"/>
+            <TextBox x:Name="txtName" Margin="5"/>
+
+            <TextBlock Text="Тактовая частота процессора (МГц): " Margin="5"/>
+            <TextBox x:Name="txtClock" Margin="5"/>
+
+            <TextBlock Text="Объем оперативной памяти (Мб): " Margin="5"/>
+            <TextBox x:Name="txtRam" Margin="5"/>
+
+            <TextBlock Text="Объём винчестера (Гб, >0): " Margin="5"/>
+            <TextBox x:Name="txtP" Margin="5"/>
+
+            <Button Content="Показать объекты" Height="30" Margin="5" Click="Button_Click"/>
+        </StackPanel>
+
+        <TextBox x:Name="txtOutput" Grid.Row="2" IsReadOnly="True" TextWrapping="Wrap" Margin="5"/>
+    </Grid>
+</Window>
